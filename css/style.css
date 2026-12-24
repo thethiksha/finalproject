@@ -39,7 +39,7 @@ header h1 {
 }
 
 header p {
-    color: #52788b;
+    color: #176b87;
     font-size: 18px;
 }
 
@@ -73,7 +73,7 @@ nav a {
 }
 
 nav a:hover {
-    background-color: #65afa0;
+    background-color: #287e83;
 }
 
 nav a:focus {
@@ -82,7 +82,7 @@ nav a:focus {
 }
 
 nav .current a {
-    background-color: #65afa0;
+    background-color: #287e83;
 }
 
 main {
@@ -152,49 +152,5 @@ img:hover {
 
 .grid > div {
     background-color: #eef7f8;
-    padding: 20px;
-    border: 1px solid #d5e9ef;
-    border-radius: 12px;
-}
-
-.grid > div:nth-child(even) {
-    background-color: #e3f2fd;
-}
-
-.healthy-grid {
-    grid-template-columns: 1fr 1fr;
-    gap: 25px;
-}
-
-.healthy-grid img {
-    width: 85%;
-    height: 150px;
-    object-fit: contain;
-    display: block;
-    margin: 10px auto;
-}
-
-.healthy-grid h3 {
-    text-align: left;
-    margin-top: 15px;
-}
-
-.healthy-grid p {
-    text-align: left;
-    margin: 10px 0;
-    line-height: 1.7;
-}
-
-.healthy-grid > div:last-child {
-    grid-column: 1 / -1;
-    width: 50%;
-    justify-self: center;
-}
-
-footer {
-    background-color: #176b87;
-    color: white;
-    text-align: center;
-    padding: 18px;
-    margin-top: 30px;
+    padding: 20
 }
